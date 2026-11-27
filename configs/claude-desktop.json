@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "arche": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://api.arche.fi/mcp",
+        "--header",
+        "X-Api-Key:${ARCHE_API_KEY}"
+      ],
+      "env": { "ARCHE_API_KEY": "YOUR_API_KEY" }
+    }
+  }
+}

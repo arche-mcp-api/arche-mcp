@@ -12,8 +12,42 @@ This repository holds client configurations and examples. The server is hosted a
 
 ## Connect
 
-1. Sign up at [app.arche.fi](https://app.arche.fi/sign-up) for a Free key: any 25 companies you choose, no card, no expiry, for personal use and evaluation.
-2. Add Arche to your client using the config below that matches it, replacing `YOUR_API_KEY`.
+There are two ways to authenticate:
+
+- **Sign in (OAuth).** Clients that support remote MCP sign-in, such as Claude and ChatGPT connectors and Cursor, need only the server URL. The client opens an Arche sign-in page; there is no key to copy or store. Signing in without an Arche account creates one on the Free plan.
+- **API key.** Any client can send a key in the `X-Api-Key` header. Sign up at [app.arche.fi](https://app.arche.fi/sign-up), or let an agent [open a Free account for its owner](https://docs.arche.fi/agent-signup) with a single API call.
+
+Either way, your plan, coverage and rate limits are the same. The Free plan is any 25 companies you choose, no card, no expiry, for personal use and evaluation. If a request carries both a key and a sign-in, the key is used.
+
+### Sign in with OAuth
+
+Add `https://api.arche.fi/mcp` as a remote MCP server with no headers, then sign in when the client asks.
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http arche https://api.arche.fi/mcp
+```
+
+Then run `/mcp` in Claude Code, choose `arche` and sign in.
+
+**Claude and ChatGPT**: add `https://api.arche.fi/mcp` as a custom connector and sign in when prompted.
+
+**Cursor**: `~/.cursor/mcp.json` ([`configs/cursor-oauth.json`](configs/cursor-oauth.json))
+
+```json
+{
+  "mcpServers": {
+    "arche": {
+      "url": "https://api.arche.fi/mcp"
+    }
+  }
+}
+```
+
+### Connect with an API key
+
+Use the config below that matches your client, replacing `YOUR_API_KEY`.
 
 **Claude Code** ([`configs/claude-code.sh`](configs/claude-code.sh))
 
@@ -82,7 +116,7 @@ claude mcp add --transport http \
 }
 ```
 
-**Any other client, or plain HTTP**: the server speaks MCP over streamable HTTP and authenticates with the `X-Api-Key` header. [`examples/http.sh`](examples/http.sh) calls a tool with `curl`.
+**Any other client, or plain HTTP**: the server speaks MCP over streamable HTTP. It accepts an API key in the `X-Api-Key` header, or an OAuth access token as `Authorization: Bearer`; a request with neither is answered `401` with the OAuth metadata a client needs to sign in. [`examples/http.sh`](examples/http.sh) calls a tool with `curl` and a key.
 
 ## Try it
 
@@ -128,7 +162,7 @@ These are the MCP limits from the [manifest](https://api.arche.fi/mcp/manifest);
 
 ## Keep your key out of git
 
-Every config here has a `YOUR_API_KEY` placeholder. Put your real key in your client's config or an environment variable (`ARCHE_API_KEY`), never in a file you commit. If a key is ever exposed, replace it.
+Signing in with OAuth stores no key in your config at all. The key-based configs here have a `YOUR_API_KEY` placeholder; put your real key in your client's config or an environment variable (`ARCHE_API_KEY`), never in a file you commit. If a key is ever exposed, replace it.
 
 ## Links
 

@@ -6,7 +6,7 @@ Arche is a hosted MCP server for financial statements from SEC filings: 17,000+ 
 
 - **Cited:** each value carries its filing's accession number and XBRL concept, and says whether it was reported or derived.
 - **As filed:** restatements are kept, not overwritten. Ask what a company had reported as of any date, before later amendments.
-- **Provable:** answers carry a replay token. Anyone can re-run it at [arche.fi/verify](https://arche.fi/verify), with no account or key, and see whether it still matches.
+- **Provable:** answers carry a replay token. Anyone can re-run it at [arche.fi/verify](https://arche.fi/verify?utm_source=github&utm_medium=arche-mcp), with no account or key, and see whether it still matches.
 
 This repository holds client configurations and examples. The server is hosted at `https://api.arche.fi/mcp`; there is nothing to install or run.
 
@@ -158,7 +158,7 @@ The full list, with the plan each tool needs, is in the [MCP docs](https://docs.
 | Scale | 1,500 |
 | Enterprise | Negotiated |
 
-These are the MCP limits from the [manifest](https://api.arche.fi/mcp/manifest); REST read limits are listed separately. See [arche.fi/pricing](https://arche.fi/pricing) for what each plan includes.
+These are the MCP limits from the [manifest](https://api.arche.fi/mcp/manifest); REST read limits are listed separately. See [arche.fi/pricing](https://arche.fi/pricing?utm_source=github&utm_medium=arche-mcp) for what each plan includes.
 
 ## Keep your key out of git
 
@@ -168,8 +168,8 @@ Signing in with OAuth stores no key in your config at all. The key-based configs
 
 - [MCP quickstart](https://docs.arche.fi/mcp/quickstart)
 - [MCP docs](https://docs.arche.fi/mcp)
-- [arche.fi/mcp](https://arche.fi/mcp)
-- [REST API](https://arche.fi/api)
+- [arche.fi/mcp](https://arche.fi/mcp?utm_source=github&utm_medium=arche-mcp)
+- [REST API](https://arche.fi/api?utm_source=github&utm_medium=arche-mcp)
 
 ## License
 

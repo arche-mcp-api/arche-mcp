@@ -33,6 +33,8 @@ Then run `/mcp` in Claude Code, choose `arche` and sign in.
 
 **Claude and ChatGPT**: add `https://api.arche.fi/mcp` as a custom connector and sign in when prompted.
 
+**Gemini CLI**: `gemini extensions install https://github.com/arche-mcp-api/arche-mcp`, then run `/mcp auth arche` and sign in.
+
 **Cursor**: `~/.cursor/mcp.json` ([`configs/cursor-oauth.json`](configs/cursor-oauth.json))
 
 ```json

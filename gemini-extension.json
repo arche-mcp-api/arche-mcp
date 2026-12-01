@@ -1,0 +1,11 @@
+{
+  "name": "arche",
+  "version": "1.0.0",
+  "description": "SEC EDGAR filings, XBRL facts and normalized financial statements for US public companies, point-in-time by filing acceptance.",
+  "mcpServers": {
+    "arche": {
+      "type": "http",
+      "url": "https://api.arche.fi/mcp"
+    }
+  }
+}

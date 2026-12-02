@@ -135,18 +135,18 @@ Once connected, ask your agent:
 
 ## Tools
 
-85 tools, 67 of them on the Free plan. The ones most answers start from:
+28 tools, 23 of them on the Free plan. The ones most answers start from:
 
 | Tool | What it does |
 | --- | --- |
-| `companies_resolve` | Resolves a ticker to its SEC CIK, as the ticker was assigned on a given date. Other tools take the ticker directly. |
-| `filings_list` | Lists a company's EDGAR filings, with amendments. |
-| `statements_normalized` | A normalized income statement, balance sheet or cash flow statement, with each filing's version of it. |
-| `facts_as_reported` | Any XBRL value a company reported, exactly as each filing reported it. |
-| `financials_get_as_of_snapshot` | The statements as they stood at a date or timestamp, with a snapshot hash and a replay token. |
-| `edgar_statements_restatements_delta` | What changed in a statement between two filings: old value, new value and difference for each metric. |
-| `edgar_companies_filings_statements_metrics_provenance` | Where one metric in one filing's statement came from. |
-| `replay_verify` | Re-runs the query behind a replay token and says whether it still matches. |
+| `find_company` | Look up a company's SEC identifiers (CIK, ticker, name) from a ticker, CIK or name, at any date, and its identifier history. |
+| `list_filings` | List a company's EDGAR filings (10-K, 10-Q, 8-K and others), filtered by form type and date. |
+| `get_statements` | Read a company's normalized income statement, balance sheet or cash flow statement, with each filing's version of it, data-quality checks and reconciliation where asked. |
+| `get_reported_facts` | Read the undimensioned values a company reported under any standard-taxonomy XBRL concept exactly as filed, or list those concepts. |
+| `get_statements_as_of` | Read a company's statements exactly as SEC filings showed them on a past date or time, with nothing filed later; the snapshot view adds a replay token. |
+| `compare_versions` | Compare how a statement changed between two of its filings, or one metric's first-filed value against its latest-filed value, with drift analytics. |
+| `trace_metric` | Trace one figure of one filing's statement to the XBRL concept, filing and mapping behind it, including any override applied, or list the mapping rules applied across the statement. |
+| `verify_result` | Prove an answer: replay a token's original response, check it still returns the same data, or check a snapshot hash. |
 
 The full list, with the plan each tool needs, is in the [MCP docs](https://docs.arche.fi/mcp) and the live manifest at [`api.arche.fi/mcp/manifest`](https://api.arche.fi/mcp/manifest).
 

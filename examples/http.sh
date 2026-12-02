@@ -10,6 +10,6 @@ curl -sS -X POST "https://api.arche.fi/mcp" \
   -H "Content-Type: application/json" \
   -d '{"jsonrpc": "2.0", "id": 1,
        "method": "tools/call",
-       "params": {"name": "companies_resolve",
-                  "arguments": {"ticker": "AAPL"}}}'
+       "params": {"name": "find_company",
+                  "arguments": {"view": "resolve_ticker", "ticker": "AAPL"}}}'
 echo

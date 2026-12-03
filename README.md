@@ -141,11 +141,11 @@ Once connected, ask your agent:
 | --- | --- |
 | `find_company` | Look up a company's SEC identifiers (CIK, ticker, name) from a ticker, CIK or name, at any date, and its identifier history. |
 | `get_filings` | List a company's EDGAR filings, or read one filing by accession: its details, every numeric XBRL fact in it, or the earnings release an 8-K filed. For the statements a filing reported, use get_statements. |
-| `get_statements` | Read a company's income statement, balance sheet or cash flow statement: as the latest filing reports it, every filed version over a range, the statements one filing reported, or as SEC filings showed them on a past date. For figures across periods, use get_time_series; for what a restatement changed, use get_restatements; for a paged past-date read with a replay token, use replay_query. |
+| `get_statements` | Read a company's income statement, balance sheet or cash flow statement: as the latest filing reports it, every filed version over a range, or the statements one filing reported. For figures across periods, use get_time_series; for what a restatement changed, use get_restatements; for statements as SEC filings showed them on a past date, use replay_query. |
 | `get_reported_facts` | Read the undimensioned values a company reported under any standard-taxonomy XBRL concept exactly as filed, or list those concepts. |
 | `get_restatements` | Read what companies restated and how: restatement alerts across companies, one statement's history across the filings that changed it, two filed versions compared, a metric's first-filed value against its latest, and a restatement's valuation impact. |
 | `trace_metric` | Trace one figure of one filing's statement to the XBRL concept, filing and mapping behind it, including any override applied, or list the mapping rules applied across the statement. |
-| `replay_query` | Get answers you can prove later: run a deterministic query, or read a company's statements as known on a past date, each with a replay token; then replay a token's original response, check its query still returns the same data, or check a snapshot hash. |
+| `replay_query` | Get answers you can prove later: run a deterministic query, or read a company's statements as known on a past date, paged with a replay token or whole with a recorded snapshot hash; then replay a token's original response, check its query still returns the same data, or check a snapshot hash. |
 
 The full list, with the plan each tool needs, is in the [MCP docs](https://docs.arche.fi/mcp) and the live manifest at [`api.arche.fi/mcp/manifest`](https://api.arche.fi/mcp/manifest).
 

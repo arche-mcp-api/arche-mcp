@@ -12,8 +12,9 @@ This repository holds client configurations and examples. The server is hosted a
 
 ## Connect
 
-There are two ways to authenticate:
+Start with no key, then sign in or add a key for more:
 
+- **No key.** Add `https://api.arche.fi/mcp` with no headers and call tools right away for ten companies: Apple, Microsoft, NVIDIA, Amazon, Alphabet, Meta, Berkshire Hathaway, JPMorgan Chase, Exxon Mobil and Walmart, one company per call. Any other company, or a tool above the Free plan, asks the client to sign in.
 - **Sign in (OAuth).** Clients that support remote MCP sign-in, such as Claude and ChatGPT connectors and Cursor, need only the server URL. The client opens an Arche sign-in page; there is no key to copy or store. Signing in without an Arche account creates one on the Free plan.
 - **API key.** Any client can send a key in the `X-Api-Key` header. Sign up at [app.arche.fi](https://app.arche.fi/sign-up), or let an agent [open a Free account for its owner](https://docs.arche.fi/agent-signup) with a single API call.
 

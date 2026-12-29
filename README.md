@@ -136,7 +136,7 @@ Once connected, ask your agent:
 
 ## Tools
 
-22 tools, 17 of them on the Free plan. The ones most answers start from:
+21 tools, 17 of them on the Free plan. The ones most answers start from:
 
 | Tool | What it does |
 | --- | --- |

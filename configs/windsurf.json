@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arche": {
+      "serverUrl": "https://api.arche.fi/mcp",
+      "headers": { "X-Api-Key": "YOUR_API_KEY" }
+    }
+  }
+}

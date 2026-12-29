@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "arche": {
+      "url": "https://api.arche.fi/mcp"
+    }
+  }
+}
